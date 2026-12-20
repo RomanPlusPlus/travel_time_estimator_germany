@@ -1,0 +1,14 @@
+6547539	Berlin	Berlin	11000000,Berlin	52.5233	13.41377	A	ADM4	DE		16			11000000	3685265		38	Europe/Berlin	2025-01-01
+6559171	München, Landeshauptstadt	Muenchen, Landeshauptstadt	09162000,Muenchen,Munich,München	48.13715	11.57612	A	ADM4	DE		02			09162000	1505005		519	Europe/Berlin	2025-01-01
+7602585	Hamburg, Freie und Hansestadt	Hamburg, Freie und Hansestadt	02000000,Hamburg	53.55073	9.99302	A	ADM4	DE		04			02000000	1862565		11	Europe/Berlin	2025-01-01
+6553153	Frankfurt am Main	Frankfurt am Main	06412000,Frankfurt,Frankfurt am Main	50.11035	8.67185	A	ADM4	DE		05			06412000	756021		112	Europe/Berlin	2025-01-01
+6547542	Frankfurt (Oder)	Frankfurt (Oder)	12053000,Frankfurt,Frankfurt (Oder)	52.3475	14.5539	A	ADM4	DE		11			12053000	57107		41	Europe/Berlin	2025-01-01
+9000001	Neustadt	Neustadt	Neustadt	49.5	10.5	A	ADM4	DE		02			09999001	5000		300	Europe/Berlin	2025-01-01
+9000002	Neustadt	Neustadt	Neustadt	53.0	10.0	A	ADM4	DE		06			03999002	12000		50	Europe/Berlin	2025-01-01
+9000003	Bergdorf	Bergdorf		49.24	10.23	A	ADM4	DE		02			09999003	1200		400	Europe/Berlin	2025-01-01
+9000004	Taldorf	Taldorf		49.27	10.26	A	ADM4	DE		02			09999004	900		380	Europe/Berlin	2025-01-01
+9000005	Walddorf	Walddorf		49.30	10.42	A	ADM4	DE		02			09999005	2400		350	Europe/Berlin	2025-01-01
+9000006	NichtGemeinde	NichtGemeinde		50.0	10.0	P	PPL	DE		02				100		200	Europe/Berlin	2025-01-01
+9000007	BadCoords	BadCoords		not_a_lat	10.0	A	ADM4	DE		02			09999007	100		200	Europe/Berlin	2025-01-01
+9000100	Bahnhof Bergthal	Bahnhof Bergthal		49.15	10.10	S	RSTN	DE		02				0		300	Europe/Berlin	2025-01-01
+9000101	Haltepunkt Kleinbach	Haltepunkt Kleinbach		49.35	10.50	S	RSTP	DE		02				0		300	Europe/Berlin	2025-01-01
