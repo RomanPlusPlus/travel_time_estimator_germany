@@ -1,0 +1,41 @@
+[build-system]
+# setuptools>=77 is needed for the SPDX `license` string and `license-files` (PEP 639).
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "travel-time-estimator"
+version = "0.1.0"
+description = "Offline, pure-Python public-transport travel-time estimator for German municipalities."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+keywords = ["germany", "public transport", "travel time", "railway", "gemeinden", "offline"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Natural Language :: English",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering :: GIS",
+]
+
+[project.urls]
+Homepage = "https://github.com/RomanPlusPlus/travel_time_estimator_germany"
+Repository = "https://github.com/RomanPlusPlus/travel_time_estimator_germany"
+Issues = "https://github.com/RomanPlusPlus/travel_time_estimator_germany/issues"
+
+[project.scripts]
+travel-time-estimator = "travel_time_estimator.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["travel_time_estimator*"]
+
+[tool.setuptools.package-data]
+travel_time_estimator = ["bundled_data/*.csv"]
